@@ -1,0 +1,14 @@
+{
+  "name": "anikoto-3",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev src/index.js",
+    "deploy": "wrangler deploy src/index.js",
+    "lint": "node --check src/index.js src/core/network.js src/core/anilist.js src/core/mapper.js src/core/smartcache.js src/core/media-proxy.js src/core/subtitles.js src/core/provider-race.js src/core/scraper.js"
+  },
+  "dependencies": {
+    "hono": "^4.13.1"
+  }
+}
